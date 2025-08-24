@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central de Controle</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Painel de Controle</h1>
+    <div class="component-container">
+        <div class="description-container">
+            <h2>Componente: </h2>
+            <div class="item-container">
+                <h2>Luzes</h2>
+                <img src="bright-icon.png" alt="bright-icon" style="max-width: 40px;
+        max-height: 40px;">
+            </div>
+        </div>
+        <div class="state-container">
+            <h2>Estado: </h2>
+            <div class="switch-container">
+                <label class="switch" id="bright">
+                    <input type="checkbox" data-name="bright">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+    </div>
+    <div class="component-container">
+        <div class="description-container">
+            <h2>Componente: </h2>
+            <div class="item-container">
+                <h2>Tomadas</h2>
+                <img src="plug-icon.jpg" alt="bright-icon" style="max-width: 40px;
+        max-height: 40px;">
+            </div>
+        </div>
+        <div class="state-container">
+            <h2>Estado: </h2>
+            <div class="switch-container">
+                <label class="switch" id="plug">
+                    <input type="checkbox" data-name="plug">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+    </div>
+    <div class="component-container">
+        <div class="description-container">
+            <h2>Componente: </h2>
+            <div class="item-container">
+                <h2>Campainha</h2>
+                <img src="alarm-icon.png" alt="bright-icon" style="max-width: 40px;
+        max-height: 40px;">
+            </div>
+        </div>
+        <div class="state-container">
+            <h2>Estado: </h2>
+            <div class="switch-container">
+                <label class="switch" id="alarm">
+                    <input type="checkbox" data-name="alarm">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
